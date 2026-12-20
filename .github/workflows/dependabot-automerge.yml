@@ -1,6 +1,6 @@
 # Based on https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/automating-dependabot-with-github-actions
 name: Dependabot auto-merge
-on: pull_request_target
+on: pull_request
 
 permissions:
     pull-requests: write
