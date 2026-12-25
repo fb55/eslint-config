@@ -43,7 +43,7 @@
         "eslint-plugin-jsdoc": "^65.9.0",
         "eslint-plugin-n": "^18.6.0",
         "eslint-plugin-package-json": "^1.15.1",
-        "eslint-plugin-unicorn": "^78.0.0",
+        "eslint-plugin-unicorn": "^81.0.2",
         "globals": "^17.15.1"
     }
 }
