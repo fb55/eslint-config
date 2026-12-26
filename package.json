@@ -22,9 +22,7 @@
     "files": [
         "flat.js",
         "rules.js",
-        "typescript.js",
-        "README.md",
-        "LICENSE"
+        "typescript.js"
     ],
     "scripts": {
         "test": "echo TODO"
